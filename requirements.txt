@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+torch
+torchvision
+opencv-python
+librosa
+numpy
+python-multipart
+pillow
+scikit-learn
